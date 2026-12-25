@@ -6,11 +6,11 @@
 
 <p align="center">
     I’m passionate about coding and building interesting software and websites! <br>
-    Just completed my Software Engineering degree in UTAR! 
+    Currently working as a Digital Engineer at Gamuda Engineering! 
 </p>
 
 <p align="center">
-    <a href="https://andy-website-mocha.vercel.app/">
+    <a href="https://andysee.vercel.app/">
         <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
     </a>
 </p>
